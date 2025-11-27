@@ -1,0 +1,78 @@
+# ──────────────────────────────
+# Python & Virtual Environment
+# ──────────────────────────────
+.venv/
+env/
+venv/
+ENV/
+env/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.ipynb_checkpoints
+
+# ──────────────────────────────
+# Whisper (OpenAI) – büyük cache dosyaları
+# ──────────────────────────────
+.cache/
+~/.cache/whisper/
+whisper/
+
+# ──────────────────────────────
+# Geçici ses dosyaları
+# ──────────────────────────────
+temp/
+temp/*
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# ──────────────────────────────
+# VS Code & IDE ayarları
+# ──────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ──────────────────────────────
+# macOS & Windows garbage
+# ──────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ──────────────────────────────
+# GitHub Codespaces (otomatik oluşanlar)
+# ──────────────────────────────
+.codespaces/
+.devcontainer/
+
+# ──────────────────────────────
+# Python build/dist
+# ──────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+*.dist-info/

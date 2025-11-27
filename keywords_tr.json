@@ -1,0 +1,18 @@
+{
+  "zeytinyağı": ["zeytinyağı", "zeytin yag", "zeytinyağ", "yağ"],
+  "tereyağı": ["tereyağı", "tereyag", "tereyağ", "süt yağı"],
+  "pastırma": ["pastırma", "pastirma", "bastırma"],
+  "gazoz": ["gazoz", "gazlı içecek", "soda"],
+  "bulgur": ["bulgur", "köftelik", "pilavlık bulgur"],
+  "pirinç": ["pirinç", "pirinc", "osmancık", "baldo", "tosya"],
+  "dondurma": ["dondurma", "donuk", "buzluk", "ice cream"],
+  "bebek maması": ["bebek maması", "mama", "bebek besini"],
+  "bebek şampuanı": ["bebek şampuanı", "bebek şampuan", "bebek sabunu"],
+  "bal": ["bal", "kahvaltı balı", "süzme bal"],
+  "domates": ["domates", "taze domates", "salçalık"],
+  "muz": ["muz", "taze muz", "ithal muz"],
+  "çamaşır deterjanı": ["çamaşır deterjanı", "deterjan", "omo", "ariel", "çamaşır suyu değil"],
+  "buzdolabı poşeti": ["buzdolabı poşeti", "poşet", "saklama poşeti"],
+  "kaya tuzu": ["kaya tuzu", "tuz", "sofra tuzu"],
+  "enerji içeceği": ["enerji içeceği", "redbull", "monster", "enerji"]
+}
